@@ -25,18 +25,27 @@ public class Ejercicio2 {
         System.out.println("Sorteo:       " + Arrays.toString(sorteo));
 
         int aciertos = contarAciertos(apuesta, sorteo);
-        System.out.println("Número de aciertos: " + aciertos); }
-
-    public int[] pedirApuesta() {
-
+        System.out.println("Número de aciertos: " + aciertos);
     }
+    /**
+     * Pide al usuario los números de su apuesta, validando rango y repetidos.
+     *
+     * @return vector con la apuesta del usuario
+     **/
+    public int[] pedirApuesta() {
+        int[] apuesta = new int[CANTIDAD];
+        int rellenados = 0;
 
-    public boolean contiene(int[] vector, int hasta, int numero) {
-        for (int i = 0; i < hasta; i++) {
-            if (vector[i] == numero) {
-                return true;
+        while (rellenados < CANTIDAD) {
+            int numero = Teclado.leerEnteroEnRango(
+                    "Número " + (rellenados + 1) + " (" + MIN + "-" + MAX + "): ", MIN, MAX);
+            if (contiene(apuesta, rellenados, numero)) {
+                System.out.println("Error: ya has introducido ese número.");
+            } else {
+                apuesta[rellenados] = numero;
+                rellenados++;
             }
         }
-        return false;
+        return apuesta;
     }
 }
