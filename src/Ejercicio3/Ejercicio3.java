@@ -17,5 +17,7 @@ public class Ejercicio3 {
         double b = Teclado.leerDecimal("Introduce el segundo valor: ");
 
         mostrarMenu();
+        int opcion = Teclado.leerEnteroEnRango("Elige una opción (1-5): ",1, 5);
+
     }
 }
