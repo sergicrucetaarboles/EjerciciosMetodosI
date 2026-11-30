@@ -20,7 +20,9 @@ public class Teclado {
     public static int leerEntero(String mensaje, int minimo, int maximo) {
         while (true) {
             int valor = leerEntero(mensaje);
-            if (valor >= minimo && valor <= maximo) return valor;
+            if (valor >= minimo && valor <= maximo) {
+                return valor;
+            }
             System.out.println("Error: el número debe estar entre " + minimo + " y " + maximo + ".");
         }
     }
@@ -42,9 +44,10 @@ public class Teclado {
         while (true) {
             System.out.print(mensaje);
             String linea = SCANNER.nextLine().trim();
-            if (!linea.isEmpty()) return Character.toLowerCase(linea.charAt(0));
+            if (!linea.isEmpty()) {
+                return Character.toLowerCase(linea.charAt(0));
+            }
             System.out.println("Error: introduce un carácter.");
         }
     }
 }
-
