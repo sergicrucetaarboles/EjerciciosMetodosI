@@ -29,6 +29,10 @@ public class Ejercicio3 {
             case 1:
                 resultado = suma(a, b);
                 break;
+            case 2:
+                resultado = resta(a, b);
+                break;
+
         }
 
     }
