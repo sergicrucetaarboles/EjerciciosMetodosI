@@ -24,5 +24,7 @@ public class Ejercicio3 {
             return;
         }
 
+        double resultado;
+
     }
 }
