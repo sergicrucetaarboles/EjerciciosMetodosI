@@ -16,9 +16,9 @@ public class Ejercicio1 {
         int numero = Teclado.leerEntero("Introduce un número entero: ");
 
         if (esPar(numero)) {
-
+            System.out.println("El número " + numero + " es par.");
         } else {
-
+            System.out.println("El número " + numero + " es impar.");
         }
     }
 
