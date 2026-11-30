@@ -37,6 +37,8 @@ public class Ejercicio4 {
             }
             else if (venta <= 50000) {
                 comision = 15000 + venta * 0.03;
+            } else {
+                comision = 20000 + venta * 0.12;
             }
         }
 
