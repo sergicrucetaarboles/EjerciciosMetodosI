@@ -47,5 +47,23 @@ public class Ejercicio2 {
             }
         }
         return apuesta;
+        /**
+         * Genera aleatoriamente los números del sorteo sin repetir ninguno.
+         *
+         * @return vector con los números del sorteo
+         **/
+        public int[] generarSorteo() {
+            int[] sorteo = new int[CANTIDAD];
+            int rellenados = 0;
+
+            while (rellenados < CANTIDAD) {
+                int numero = (int) (Math.random() * (MAX - MIN + 1)) + MIN;
+                if (!contiene(sorteo, rellenados, numero)) {
+                    sorteo[rellenados] = numero;
+                    rellenados++;
+                }
+            }
+            return sorteo;
+        }
     }
 }
