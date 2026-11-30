@@ -20,4 +20,8 @@ public class Ejercicio2 {
     public void inicio() {
 
     }
+
+    public int[] pedirApuesta() {
+
+    }
 }
