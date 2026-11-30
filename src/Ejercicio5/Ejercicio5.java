@@ -13,4 +13,8 @@ public class Ejercicio5 {
         Main programa = new Main();
         programa.inicio();
     }
+    public void inicio() {
+        teclado.useLocale(Locale.US); // Permite escribir decimales con punto
+
+    }
 }
