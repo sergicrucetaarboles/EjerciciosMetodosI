@@ -11,4 +11,9 @@ public class Ejercicio2 {
     private static final int CANTIDAD = 6;
     private static final int MIN = 0;
     private static final int MAX = 49;
+
+    public static void main(String[] args) {
+        Ejercicio2 programa = new Ejercicio2();
+        programa.inicio();
+    }
 }
