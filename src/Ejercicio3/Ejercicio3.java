@@ -63,14 +63,38 @@ public class Ejercicio3 {
         public double suma(double a, double b) {
             return a + b;
         }
+        /**
+         * Resta dos valores.
+         *
+         * @param a minuendo
+         * @param b sustraendo
+         * @return la resta a - b
+         **/
         public double resta(double a, double b) {
             return a - b;
         }
+        /**
+         * Multiplica dos valores.
+         *
+         * @param a primer factor
+         * @param b segundo factor
+         * @return el producto de a y b
+         **/
         public double producto(double a, double b) {
             return a * b;
         }
+        /**
+         * Divide dos valores.
+         *
+         * @param a dividendo
+         * @param b divisor (debe ser distinto de cero)
+         * @return el cociente a / b
+         **/
         public double division(double a, double b) {
             return a / b;
+        }
+        public double exponencial(double base, double exponente) {
+
         }
     }
 }
