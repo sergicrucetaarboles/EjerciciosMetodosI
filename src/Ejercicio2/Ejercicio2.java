@@ -18,14 +18,14 @@ public class Ejercicio2 {
     }
 
     public void inicio() {
-        int[] apuesta = new int[CANTIDAD];
-        int rellenados = 0;
+        int[] apuesta = pedirApuesta();
+        int[] sorteo = generarSorteo();
 
-        while (rellenados < CANTIDAD) {
-            int numero = Teclado.leerEnteroEnRango(
-                    "Número " + (rellenados + 1)  + " (" + MIN + "-" + MAX + "): ", MIN,  MAX);
-        }
-    }
+        System.out.println("Tu apuesta:   " + Arrays.toString(apuesta));
+        System.out.println("Sorteo:       " + Arrays.toString(sorteo));
+
+        int aciertos = contarAciertos(apuesta, sorteo);
+        System.out.println("Número de aciertos: " + aciertos); }
 
     public int[] pedirApuesta() {
 
