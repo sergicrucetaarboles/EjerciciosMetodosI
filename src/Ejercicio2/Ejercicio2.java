@@ -22,7 +22,11 @@ public class Ejercicio2 {
         int rellenados = 0;
 
         while (rellenados < CANTIDAD) {
-
+            int numero = Teclado.leerEnteroEnRango(
+                    "Número " + (rellenados + 1)
+                            + " (" + MIN + "-" + MAX + "): ",
+                    MIN,
+                    MAX);
         }
     }
 
