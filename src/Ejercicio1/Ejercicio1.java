@@ -12,7 +12,11 @@ public class Ejercicio1 {
 
     }
 
-    private void inicio() {
+    public void inicio() {
         int numero = Teclado.leerEntero("Introduce un número entero: ");
+    }
+
+    public boolean esPar(int numero) {
+
     }
 }
