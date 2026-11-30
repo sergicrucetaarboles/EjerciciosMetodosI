@@ -10,7 +10,11 @@ package Ejercicio4;
 public class Ejercicio4 {
     public static void main(String[] args) {
 
+        Ejercicio4 programa = new Ejercicio4();
 
+        public void inicio() {
+
+        }
 
 
 
