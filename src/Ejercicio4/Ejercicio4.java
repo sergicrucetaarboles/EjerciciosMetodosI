@@ -22,6 +22,17 @@ public class Ejercicio4 {
             System.out.println( "La comisión del vendedor es: " + comision);
         }
 
+        /**
+         * Calcula la comisión de un vendedor según el importe de la venta.
+         * Menos de 20.000: 7.000 + 2 %. De 20.000 a 50.000: 15.000 + 3 %.
+         * Más de 50.000: 20.000 + 12 %.
+         *
+         * @param venta importe de la venta
+         * @return la comisión total (bonificación fija más porcentaje)
+         **/
+        public double calcula_bonificacion(double venta) {
+
+        }
 
 
 
