@@ -20,6 +20,10 @@ public class Ejercicio2 {
     public void inicio() {
         int[] apuesta = new int[CANTIDAD];
         int rellenados = 0;
+
+        while (rellenados < CANTIDAD) {
+
+        }
     }
 
     public int[] pedirApuesta() {
