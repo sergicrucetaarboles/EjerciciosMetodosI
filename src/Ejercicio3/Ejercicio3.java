@@ -41,7 +41,21 @@ public class Ejercicio3 {
             default:
                 resultado = exponencial(a, b);
                 break;
+            System.out.println("Resultado: " + resultado);
         }
-
     }
+    /** Muestra por consola el menú de operaciones. */
+    public void mostrarMenu() {
+        System.out.println("MENÚ:");
+        System.out.println("1. Suma");
+        System.out.println("2. Resta");
+        System.out.println("3. Producto");
+        System.out.println("4. División");
+        System.out.println("5. Exponencial");
+
+
+
+
+
+
 }
