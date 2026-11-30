@@ -32,6 +32,9 @@ public class Ejercicio4 {
          **/
         public double calcula_bonificacion(double venta) {
             double comision;
+            if (venta < 20000) {
+                comision = 7000 + venta * 0.02;
+            }
 
         }
 
