@@ -9,4 +9,8 @@ public class Ejercicio5 {
 
     Scanner teclado = new Scanner(System.in);
 
+    public static void main(String[] args) {
+        Main programa = new Main();
+
+    }
 }
