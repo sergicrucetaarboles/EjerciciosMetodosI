@@ -31,6 +31,7 @@ public class Ejercicio4 {
          * @return la comisión total (bonificación fija más porcentaje)
          **/
         public double calcula_bonificacion(double venta) {
+            double comision;
 
         }
 
