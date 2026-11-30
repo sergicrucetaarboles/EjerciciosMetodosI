@@ -20,6 +20,11 @@ public class Ejercicio1 {
         } else {
             System.out.println("El número " + numero + " es impar.");
         }
+        /**
+         * Decide si un número entero es par.
+         * @param numero el número a comprobar
+         * @return true si el número es par, false si es impar
+         **/
     }
 
     public boolean esPar(int numero) {
