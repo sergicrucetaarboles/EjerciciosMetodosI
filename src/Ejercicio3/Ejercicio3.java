@@ -19,5 +19,10 @@ public class Ejercicio3 {
         mostrarMenu();
         int opcion = Teclado.leerEnteroEnRango("Elige una opción (1-5): ",1, 5);
 
+        if (opcion == 4 && b == 0) {
+            System.out.println("Error: no se puede dividir entre cero.");
+            return;
+        }
+
     }
 }
