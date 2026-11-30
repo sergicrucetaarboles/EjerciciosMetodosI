@@ -40,28 +40,7 @@ public class Ejercicio4 {
             } else {
                 comision = 20000 + venta * 0.12;
             }
+            return comision;
         }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     }
 }
