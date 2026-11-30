@@ -4,5 +4,7 @@ import java.util.Scanner;
 
 public class Ejercicio5 {
 
+    final double CERO_ABSOLUTO_CELSIUS = -273.15;
+    final double CERO_ABSOLUTO_FAHRENHEIT = -459.67;
 
 }
