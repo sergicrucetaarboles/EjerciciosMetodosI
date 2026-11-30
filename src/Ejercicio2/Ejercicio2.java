@@ -1,7 +1,7 @@
 import java.util.Arrays;
 
 /**
- * Ejercicio 2: calcula el número de aciertos en la primitiva.
+ * Ejercicio 02: calcula el número de aciertos en la primitiva.
  * El usuario introduce 6 números y el ordenador genera aleatoriamente
  * los 6 números del sorteo (valores entre 0 y 49).
  **/
@@ -80,6 +80,22 @@ public class Ejercicio2 {
                 }
             }
             return false;
+        }
+        /**
+         * Cuenta cuántos números de la apuesta están en el sorteo.
+         *
+         * @param apuesta vector con los números del usuario
+         * @param sorteo vector con los números del sorteo
+         * @return número de aciertos
+         */
+        public int contarAciertos(int[] apuesta, int[] sorteo) {
+            int aciertos = 0;
+            for (int i = 0; i < apuesta.length; i++) {
+                if (contiene(sorteo, sorteo.length, apuesta[i])) {
+                    aciertos++;
+                }
+            }
+            return aciertos;
         }
     }
 }
