@@ -17,6 +17,6 @@ public class Ejercicio1 {
     }
 
     public boolean esPar(int numero) {
-
+        return numero % 2 == 0;
     }
 }
