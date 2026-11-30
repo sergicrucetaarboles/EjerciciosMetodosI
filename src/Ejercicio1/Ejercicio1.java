@@ -13,6 +13,6 @@ public class Ejercicio1 {
     }
 
     private void inicio() {
-        
+        int numero = Teclado.leerEntero("Introduce un número entero: ");
     }
 }
