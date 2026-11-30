@@ -19,6 +19,7 @@ public class Ejercicio4 {
         public void inicio() {
             double venta = Teclado.leerDecimalPositivo( "Introduce el importe de la venta: ");
             double comision = calcula_bonificacion(venta);
+            System.out.println( "La comisión del vendedor es: " + comision);
         }
 
 
