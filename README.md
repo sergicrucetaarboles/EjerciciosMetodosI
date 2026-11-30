@@ -17,18 +17,18 @@ Siguiendo lo que exige el enunciado, todos los datos se introducen por teclado y
  
 ## 2. Estructura de archivos
  
-El proyecto se compone de siete archivos Java que deben estar todos en la misma carpeta. Seis de ellos corresponden a un ejercicio cada uno (`Ejercicio1.java` hasta `Ejercicio6.java`). El séptimo, `Teclado.java`, es una clase auxiliar con métodos estáticos que leen y validan los datos del usuario. Se creó una sola vez para no repetir el mismo código de validación en los seis programas, aplicando así la idea de reutilizar código que se explica en la teoría de métodos.
+El proyecto contiene una clase auxiliar, `Teclado.java`, y una carpeta independiente para cada ejercicio, desde `Ejercicio1` hasta `Ejercicio6`.
  
 ```
 proyecto/
 ├── README.md
 ├── Teclado.java
-├── Ejercicio1.java
-├── Ejercicio2.java
-├── Ejercicio3.java
-├── Ejercicio4.java
-├── Ejercicio5.java
-└── Ejercicio6.java
+├── Ejercicio1/Ejercicio1.java
+├── Ejercicio2/Ejercicio2.java
+├── Ejercicio3/Ejercicio3.java
+├── Ejercicio4/Ejercicio4.java
+├── Ejercicio5/Ejercicio5.java
+└── Ejercicio6/Ejercicio6.java
 ```
  
 ## 3. Requisitos
@@ -37,14 +37,14 @@ Para compilar y ejecutar el proyecto hace falta tener instalado el JDK de Java (
  
 ## 4. Compilación y ejecución
  
-Desde una terminal situada en la carpeta del proyecto, primero se compilan todos los archivos a la vez y después se ejecuta el ejercicio que se quiera probar.
+Desde una terminal situada en la carpeta del proyecto, compila el ejercicio que quieras probar junto con `Teclado.java`. Por ejemplo, para el ejercicio 1:
  
 ```
-javac *.java
-java Ejercicio1
+javac Teclado.java Ejercicio1\Ejercicio1.java
+java -cp ".;Ejercicio1" Ejercicio1
 ```
  
-Para probar otro ejercicio basta con cambiar el número, por ejemplo `java Ejercicio4`.
+Para probar otro ejercicio, cambia las rutas y el nombre de la clase; por ejemplo: `javac Teclado.java Ejercicio4\Ejercicio4.java` y `java -cp ".;Ejercicio4" Ejercicio4`.
  
 Una nota práctica: en un ordenador configurado en español, Java espera la coma como separador decimal (por ejemplo `3,5`). Si en tu equipo funciona con punto, no hay que cambiar nada.
  
