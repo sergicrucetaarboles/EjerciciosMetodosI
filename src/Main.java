@@ -1,13 +1,24 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+public class Main {
+    public static void main(String[] args) {
+        int opcion;
+        do {
+            System.out.println("\n=== EJERCICIOS MÉTODOS (I) ===");
+            for (int i = 1; i <= 6; i++) {
+                System.out.println(i + ". Ejecutar Ejercicio " + i);
+            }
+            System.out.println("0. Salir");
+            opcion = Teclado.leerEntero("Elige una opción: ", 0, 6);
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+            switch (opcion) {
+                case 1: Ejercicio1.main(new String[0]); break;
+                case 2: Ejercicio2.main(new String[0]); break;
+                case 3: Ejercicio3.main(new String[0]); break;
+                case 4: Ejercicio4.main(new String[0]); break;
+                case 5: Ejercicio5.main(new String[0]); break;
+                case 6: Ejercicio6.main(new String[0]); break;
+                case 0: System.out.println("Hasta luego."); break;
+            }
+        } while (opcion != 0);
     }
 }
+

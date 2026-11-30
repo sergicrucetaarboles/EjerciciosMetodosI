@@ -1,0 +1,18 @@
+/**
+ * Ejercicio 1: el usuario introduce un número y el programa indica
+ * si es par o impar mediante un método que decide si un número es par.
+ **/
+
+package Ejercicio1;
+
+public class Ejercicio1 {
+    public static void Main(String[] args) {
+        Ejercicio1 programa = new Ejercicio1();
+        programa.inicio();
+
+    }
+
+    private void inicio() {
+        
+    }
+}
