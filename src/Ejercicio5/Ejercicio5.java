@@ -16,5 +16,7 @@ public class Ejercicio5 {
     public void inicio() {
         teclado.useLocale(Locale.US); // Permite escribir decimales con punto
 
+        int opcion = pedirOpcion();
+
     }
 }
