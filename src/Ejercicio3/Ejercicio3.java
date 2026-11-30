@@ -53,9 +53,15 @@ public class Ejercicio3 {
         System.out.println("4. División");
         System.out.println("5. Exponencial");
 
+        /**
+         * Suma dos valores.
+         *
+         * @param a primer sumando
+         * @param b segundo sumando
+         * @return la suma de a y b
+         **/
+        public double suma(double a, double b) {
 
-
-
-
-
+        }
+    }
 }
