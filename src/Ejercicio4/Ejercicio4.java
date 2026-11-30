@@ -13,7 +13,7 @@ public class Ejercicio4 {
         Ejercicio4 programa = new Ejercicio4();
 
         public void inicio() {
-
+            programa.inicio();
         }
 
 
