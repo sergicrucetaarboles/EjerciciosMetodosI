@@ -35,6 +35,9 @@ public class Ejercicio3 {
             case 3:
                 resultado = producto(a, b);
                 break;
+            case 4:
+                resultado = division(a, b);
+                break;
         }
 
     }
