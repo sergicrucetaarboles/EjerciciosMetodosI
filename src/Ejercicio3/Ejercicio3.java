@@ -61,7 +61,7 @@ public class Ejercicio3 {
          * @return la suma de a y b
          **/
         public double suma(double a, double b) {
-
+            return a + b;
         }
     }
 }
