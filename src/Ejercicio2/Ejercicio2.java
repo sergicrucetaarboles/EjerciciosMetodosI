@@ -65,5 +65,21 @@ public class Ejercicio2 {
             }
             return sorteo;
         }
+        /**
+         * Comprueba si un número está entre las primeras posiciones de un vector.
+         *
+         * @param vector el vector donde buscar
+         * @param hasta cantidad de posiciones a revisar desde el inicio
+         * @param numero el número buscado
+         * @return true si el número aparece, false en caso contrario
+         **/
+        public boolean contiene(int[] vector, int hasta, int numero) {
+            for (int i = 0; i < hasta; i++) {
+                if (vector[i] == numero) {
+                    return true;
+                }
+            }
+            return false;
+        }
     }
 }
