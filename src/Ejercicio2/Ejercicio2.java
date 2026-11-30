@@ -16,4 +16,8 @@ public class Ejercicio2 {
         Ejercicio2 programa = new Ejercicio2();
         programa.inicio();
     }
+
+    public void inicio() {
+
+    }
 }
