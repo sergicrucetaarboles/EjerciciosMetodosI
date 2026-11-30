@@ -38,6 +38,9 @@ public class Ejercicio3 {
             case 4:
                 resultado = division(a, b);
                 break;
+            default:
+                resultado = exponencial(a, b);
+                break;
         }
 
     }
