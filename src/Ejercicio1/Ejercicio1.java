@@ -14,6 +14,12 @@ public class Ejercicio1 {
 
     public void inicio() {
         int numero = Teclado.leerEntero("Introduce un número entero: ");
+
+        if (esPar(numero)) {
+
+        } else {
+
+        }
     }
 
     public boolean esPar(int numero) {
