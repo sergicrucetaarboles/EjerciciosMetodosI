@@ -25,6 +25,9 @@ public class Ejercicio3 {
         }
 
         double resultado;
+        switch (opcion) {
+
+        }
 
     }
 }
