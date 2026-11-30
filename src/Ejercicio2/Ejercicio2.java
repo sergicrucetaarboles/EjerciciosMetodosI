@@ -32,6 +32,11 @@ public class Ejercicio2 {
     }
 
     public boolean contiene(int[] vector, int hasta, int numero) {
-
+        for (int i = 0; i < hasta; i++) {
+            if (vector[i] == numero) {
+                return true;
+            }
+        }
+        return false;
     }
 }
