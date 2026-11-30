@@ -1,27 +1,12 @@
+package Ejercicio4;
+
+/**
+ * Ejercicio 4: bonificación de un vendedor.
+ * La comisión depende del importe de la venta:
+ * menos de 20.000: 7.000 + 2 %; de 20.000 a 50.000: 15.000 + 3 %;
+ * más de 50.000: 20.000 + 12 %.
+ **/
+
 public class Ejercicio4 {
-    public double calcula_bonificacion(double venta) {
-        if (venta < 20000) {
-            return 7000 + venta * 0.02;
-        }
-        if (venta <= 50000) {
-            return 15000 + venta * 0.03;
-        }
-        return 20000 + venta * 0.12;
-    }
 
-    public void inicio() {
-        double venta;
-        do {
-            venta = Teclado.leerDouble("Introduce el importe de la venta: ");
-            if (venta < 0) {
-                System.out.println("Error: la venta no puede ser negativa.");
-            }
-        } while (venta < 0);
-
-        System.out.println("La comisión del vendedor es: " + calcula_bonificacion(venta));
-    }
-
-    public static void main(String[] args) {
-        new Ejercicio4().inicio();
-    }
 }
