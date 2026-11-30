@@ -23,14 +23,15 @@ public class Ejercicio2 {
 
         while (rellenados < CANTIDAD) {
             int numero = Teclado.leerEnteroEnRango(
-                    "Número " + (rellenados + 1)
-                            + " (" + MIN + "-" + MAX + "): ",
-                    MIN,
-                    MAX);
+                    "Número " + (rellenados + 1)  + " (" + MIN + "-" + MAX + "): ", MIN,  MAX);
         }
     }
 
     public int[] pedirApuesta() {
+
+    }
+
+    public boolean contiene(int[] vector, int hasta, int numero) {
 
     }
 }
