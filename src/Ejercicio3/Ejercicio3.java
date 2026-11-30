@@ -94,6 +94,7 @@ public class Ejercicio3 {
             return a / b;
         }
         public double exponencial(double base, double exponente) {
+            return Math.pow(base, exponente);
 
         }
     }
