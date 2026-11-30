@@ -18,5 +18,10 @@ public class Ejercicio5 {
 
         int opcion = pedirOpcion();
 
+        if (opcion == 1) {
+
+        }  else {
+
+        }
     }
 }
