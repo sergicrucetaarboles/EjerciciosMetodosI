@@ -15,5 +15,7 @@ public class Ejercicio3 {
     public void inicio() {
         double a = Teclado.leerDecimal("Introduce el primer valor: ");
         double b = Teclado.leerDecimal("Introduce el segundo valor: ");
+
+        mostrarMenu();
     }
 }
