@@ -16,6 +16,9 @@ public class Ejercicio4 {
             programa.inicio();
         }
 
+        public void inicio() {
+            double venta = Teclado.leerDecimalPositivo( "Introduce el importe de la venta: ");
+        }
 
 
 
