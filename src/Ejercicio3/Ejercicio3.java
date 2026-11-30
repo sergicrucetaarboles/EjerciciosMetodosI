@@ -67,7 +67,8 @@ public class Ejercicio3 {
             return a - b;
         }
         public double producto(double a, double b) {
-
+            return a * b;
         }
+
     }
 }
