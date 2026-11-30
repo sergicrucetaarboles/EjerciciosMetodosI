@@ -1,5 +1,14 @@
 import java.util.Arrays;
 
+/**
+ * Ejercicio 2: calcula el número de aciertos en la primitiva.
+ * El usuario introduce 6 números y el ordenador genera aleatoriamente
+ * los 6 números del sorteo (valores entre 0 y 49).
+ **/
+
 public class Ejercicio2 {
 
+    private static final int CANTIDAD = 6;
+    private static final int MIN = 0;
+    private static final int MAX = 49;
 }
