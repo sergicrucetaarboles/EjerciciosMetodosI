@@ -26,7 +26,9 @@ public class Ejercicio3 {
 
         double resultado;
         switch (opcion) {
-
+            case 1:
+                resultado = suma(a, b);
+                break;
         }
 
     }
