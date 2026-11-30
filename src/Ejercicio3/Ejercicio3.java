@@ -10,5 +10,10 @@ public class Ejercicio3 {
     public static void main(String[] args) {
 
         Ejercicio3 programa = new Ejercicio3();
+        programa.inicio();
+    }
+    public void inicio() {
+        double a = Teclado.leerDecimal("Introduce el primer valor: ");
+        double b = Teclado.leerDecimal("Introduce el segundo valor: ");
     }
 }
