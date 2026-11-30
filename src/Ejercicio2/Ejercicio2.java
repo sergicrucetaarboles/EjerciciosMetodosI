@@ -18,7 +18,8 @@ public class Ejercicio2 {
     }
 
     public void inicio() {
-
+        int[] apuesta = new int[CANTIDAD];
+        int rellenados = 0;
     }
 
     public int[] pedirApuesta() {
