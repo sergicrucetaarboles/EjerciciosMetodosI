@@ -24,4 +24,16 @@ public class Ejercicio5 {
 
         }
     }
-}
+    /**
+     * Convierte una temperatura de grados Celsius a grados Fahrenheit
+     * mediante la fórmula fahrenheit = (9.0 / 5) * celsius + 32.
+     *
+     * @param celsius la temperatura en grados Celsius
+     *
+     * @return la temperatura equivalente en grados Fahrenheit
+     */
+    public double celsiusAFahrenheit(double celsius) {
+        double fahrenheit = (9.0 / 5) * celsius + 32;
+        return fahrenheit;
+
+    }
