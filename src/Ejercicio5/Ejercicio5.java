@@ -1,3 +1,6 @@
+import java.util.Locale;
+import java.util.Scanner;
+
 public class Ejercicio5 {
 
     public static void main(String[] args) {
@@ -5,8 +8,40 @@ public class Ejercicio5 {
         programa.inicio();
     }
 
+
     public void inicio() {
-    /**
+
+        public double leerTemperatura(Scanner teclado,
+                String mensaje,
+        double minimo) {
+
+            double valor = 0;
+            boolean esValido = false;
+
+            while (!esValido) {
+                System.out.print(mensaje);
+
+                if (teclado.hasNextDouble()) {
+                    valor = teclado.nextDouble();
+
+                    if (valor >= minimo) {
+                        esValido = true;
+                    } else {
+                        System.out.println(
+                                "Error: no puede ser inferior a "
+                                        + minimo);
+                    }
+                } else {
+                    teclado.next();
+                    System.out.println(
+                            "Error: debes escribir un número.");
+                }
+            }
+
+            return valor;
+        }
+
+        /**
      * Convierte una temperatura de grados Celsius a grados Fahrenheit.
      *
      * @param celsius temperatura en grados Celsius
