@@ -1,3 +1,5 @@
+package Ejercicio5;
+
 import java.util.Locale;
 import java.util.Scanner;
 
@@ -7,7 +9,6 @@ public class Ejercicio5 {
         Ejercicio5 programa = new Ejercicio5();
         programa.inicio();
     }
-
 
     public void inicio() {
         final double CERO_ABSOLUTO_CELSIUS = -273.15;
@@ -46,55 +47,56 @@ public class Ejercicio5 {
 
         teclado.close();
     }
-        public double leerTemperatura(Scanner teclado,
-                String mensaje,
-        double minimo) {
 
-            double valor = 0;
-            boolean esValido = false;
+    public double leerTemperatura(Scanner teclado,
+                                  String mensaje,
+                                  double minimo) {
 
-            while (!esValido) {
-                System.out.print(mensaje);
+        double valor = 0;
+        boolean esValido = false;
 
-                if (teclado.hasNextDouble()) {
-                    valor = teclado.nextDouble();
+        while (!esValido) {
+            System.out.print(mensaje);
 
-                    if (valor >= minimo) {
-                        esValido = true;
-                    } else {
-                        System.out.println(
-                                "Error: no puede ser inferior a "
-                                        + minimo);
-                    }
+            if (teclado.hasNextDouble()) {
+                valor = teclado.nextDouble();
+
+                if (valor >= minimo) {
+                    esValido = true;
                 } else {
-                    teclado.next();
                     System.out.println(
-                            "Error: debes escribir un número.");
+                            "Error: no puede ser inferior a "
+                                    + minimo);
                 }
+            } else {
+                teclado.next();
+                System.out.println(
+                        "Error: debes escribir un número.");
             }
-
-            return valor;
         }
 
-        /**
+        return valor;
+    }
+
+    /**
      * Convierte una temperatura de grados Celsius a grados Fahrenheit.
      *
      * @param celsius temperatura en grados Celsius
      * @return temperatura en grados Fahrenheit
      */
-        public double convertirCelsiusAFahrenheit(double celsius) {
-            double fahrenheit = (9.0 / 5) * celsius + 32;
-            return fahrenheit;
-        }
-        /**
-         * Convierte una temperatura de grados Fahrenheit a grados Celsius.
-         *
-         * @param fahrenheit temperatura en grados Fahrenheit
-         * @return temperatura en grados Celsius
-         */
-        public double convertirFahrenheitACelsius(double fahrenheit) {
-            double celsius = (5.0 / 9) * (fahrenheit - 32);
-            return celsius;
-        }
+    public double convertirCelsiusAFahrenheit(double celsius) {
+        double fahrenheit = (9.0 / 5) * celsius + 32;
+        return fahrenheit;
+    }
+
+    /**
+     * Convierte una temperatura de grados Fahrenheit a grados Celsius.
+     *
+     * @param fahrenheit temperatura en grados Fahrenheit
+     * @return temperatura en grados Celsius
+     */
+    public double convertirFahrenheitACelsius(double fahrenheit) {
+        double celsius = (5.0 / 9) * (fahrenheit - 32);
+        return celsius;
     }
 }
