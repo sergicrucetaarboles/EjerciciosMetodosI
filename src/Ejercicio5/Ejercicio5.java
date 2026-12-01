@@ -16,5 +16,15 @@ public class Ejercicio5 {
             double fahrenheit = (9.0 / 5) * celsius + 32;
             return fahrenheit;
         }
+        /**
+         * Convierte una temperatura de grados Fahrenheit a grados Celsius.
+         *
+         * @param fahrenheit temperatura en grados Fahrenheit
+         * @return temperatura en grados Celsius
+         */
+        public double convertirFahrenheitACelsius(double fahrenheit) {
+            double celsius = (5.0 / 9) * (fahrenheit - 32);
+            return celsius;
+        }
     }
 }
