@@ -47,6 +47,39 @@ public class Ejercicio5 {
 
         teclado.close();
     }
+    public double leerMedida(Scanner teclado,
+                             String mensaje) {
+
+        double medida = 0;
+        boolean esValida = false;
+
+        while (!esValida) {
+
+            System.out.print(mensaje);
+
+            if (teclado.hasNextDouble()) {
+
+                medida = teclado.nextDouble();
+
+                esValida =
+                        Double.isFinite(medida)
+                                && medida > 0;
+
+            } else {
+
+                teclado.next();
+            }
+
+            teclado.nextLine();
+
+            if (!esValida) {
+                System.out.println(
+                        "Dato incorrecto. Escribe un número mayor que 0.");
+            }
+        }
+
+        return medida;
+    }
 
     public char leerOpcion(Scanner teclado) {
         String texto = "";
