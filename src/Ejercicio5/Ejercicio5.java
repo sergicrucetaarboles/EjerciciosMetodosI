@@ -48,6 +48,31 @@ public class Ejercicio5 {
         teclado.close();
     }
 
+    public char leerOpcion(Scanner teclado) {
+        String texto = "";
+        boolean esValida = false;
+
+        while (!esValida) {
+            System.out.print(
+                    "Escribe a (área) o v (volumen): ");
+
+            texto = teclado.nextLine()
+                    .trim()
+                    .toLowerCase();
+
+            esValida =
+                    texto.equals("a")
+                            || texto.equals("v");
+
+            if (!esValida) {
+                System.out.println(
+                        "Opción incorrecta.");
+            }
+        }
+
+        return texto.charAt(0);
+    }
+
     public double leerTemperatura(Scanner teclado,
                                   String mensaje,
                                   double minimo) {
