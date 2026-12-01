@@ -10,7 +10,42 @@ public class Ejercicio5 {
 
 
     public void inicio() {
+        final double CERO_ABSOLUTO_CELSIUS = -273.15;
+        final double CERO_ABSOLUTO_FAHRENHEIT = -459.67;
 
+        Scanner teclado = new Scanner(System.in);
+        teclado.useLocale(Locale.US);
+
+        double celsius = leerTemperatura(
+                teclado,
+                "Introduce los grados Celsius: ",
+                CERO_ABSOLUTO_CELSIUS);
+
+        double resultadoFahrenheit =
+                convertirCelsiusAFahrenheit(celsius);
+
+        System.out.printf(
+                Locale.US,
+                "%.2f Celsius = %.2f Fahrenheit%n",
+                celsius,
+                resultadoFahrenheit);
+
+        double fahrenheit = leerTemperatura(
+                teclado,
+                "Introduce los grados Fahrenheit: ",
+                CERO_ABSOLUTO_FAHRENHEIT);
+
+        double resultadoCelsius =
+                convertirFahrenheitACelsius(fahrenheit);
+
+        System.out.printf(
+                Locale.US,
+                "%.2f Fahrenheit = %.2f Celsius%n",
+                fahrenheit,
+                resultadoCelsius);
+
+        teclado.close();
+    }
         public double leerTemperatura(Scanner teclado,
                 String mensaje,
         double minimo) {
